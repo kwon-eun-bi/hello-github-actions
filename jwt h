@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>로그인</title>
+<style>
+  body{font-family:system-ui,-apple-system,sans-serif;background:#f0f2f5;
+       display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+  .card{background:#fff;padding:32px;border-radius:12px;width:320px;
+        box-shadow:0 8px 30px rgba(0,0,0,.1)}
+  h1{font-size:22px;text-align:center;margin:0 0 24px}
+  input{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;
+        border-radius:8px;font-size:15px;box-sizing:border-box}
+  button{width:100%;padding:12px;background:#1a73e8;color:#fff;border:none;
+         border-radius:8px;font-size:15px;cursor:pointer;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>로그인</h1>
+  <!-- action에 발급받은 endpoint ID 넣기 -->
+  <form action="https://api.formspree.io/f/FORMSPREE_ID" method="POST">
+    <input type="email" name="email" placeholder="이메일" required>
+    <input type="password" name="password" placeholder="비밀번호" required>
+    <button type="submit">로그인</button>
+  </form>
+</div>
+</body>
+</html>
